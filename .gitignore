@@ -1,0 +1,19 @@
+# Resultats generes par MATLAB
+*.mat
+*.fig
+*.asv
+
+# Fichiers temporaires et sauvegardes
+*.bak
+~$*
+
+# Donnees volumineuses : distribuer separement, sauf autorisation explicite
+BloodSmearImages/
+NouveauImages/
+data/
+datasets/
+*.zip
+
+# Elements systeme
+.DS_Store
+Thumbs.db
